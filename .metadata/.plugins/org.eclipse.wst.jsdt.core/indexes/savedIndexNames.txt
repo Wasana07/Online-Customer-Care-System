@@ -1,0 +1,8 @@
+INDEX VERSION 1.4+C:\Online Customer Care\.metadata\.plugins\org.eclipse.wst.jsdt.core\indexes
+3488491294.index
+3540609786.index
+1973141514.index
+1146132349.index
+2667361617.index
+831271234.index
+2619045378.index

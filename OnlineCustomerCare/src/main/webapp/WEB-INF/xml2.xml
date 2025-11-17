@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+ <web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" version="3.1">
+ 
+         <servlet>
+             <servlet-name> PaymentInsert</servlet-name>
+             <servlet-class>PaymentPackage.PaymentInsert</servlet-class>
+         </servlet>
+         <servlet-mapping>
+               <servlet-name>PaymentInsert</servlet-name>
+               <url-pattern>/PaymentInsert</url-pattern>
+          </servlet-mapping>
+          
+         <servlet>
+                <servlet-name>GetAllPayment </servlet-name>
+                <servlet-class>PaymentPackage.GetAllPayment</servlet-class>
+            </servlet>
+          <servlet-mapping>
+                  <servlet-name>GetAllPayment</servlet-name>
+                   <url-pattern>/GetAllPayment</url-pattern>
+          </servlet-mapping>
+          
+          <servlet>
+                 <servlet-name>PaymentUpdate </servlet-name>
+                  <servlet-class>PaymentPackage.PaymentUpdate</servlet-class>
+          </servlet>
+          <servlet-mapping>
+                      <servlet-name>PaymentUpdate</servlet-name>
+                       <url-pattern>/PaymentUpdate</url-pattern>
+            </servlet-mapping>
+            
+           <servlet>
+                  <servlet-name>PaymentDelete </servlet-name>
+                  <servlet-class>PaymentPackage.PaymentDelete</servlet-class>
+            </servlet>
+            <servlet-mapping>
+                      <servlet-name>PaymentDelete</servlet-name>
+                        <url-pattern>/PaymentDelete</url-pattern>
+             </servlet-mapping>
+</web-app>

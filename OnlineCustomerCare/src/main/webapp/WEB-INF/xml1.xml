@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd" version="3.1">
+
+     <servlet>
+         <servlet-name>FeedbackInsert </servlet-name>
+          <servlet-class>Hotel.FeedbackInsert</servlet-class>
+      </servlet>
+      <servlet-mapping>
+             <servlet-name>FeedbackInsert</servlet-name>
+             <url-pattern>/FeedbackInsert</url-pattern>
+       </servlet-mapping>
+       
+       <servlet>
+             <servlet-name>GetAllFeedback </servlet-name>
+             <servlet-class>Hotel.GetAllFeedback</servlet-class>
+        </servlet>
+        <servlet-mapping>
+                 <servlet-name>GetAllFeedback</servlet-name>
+                  <url-pattern>/GetAllFeedback</url-pattern>
+          </servlet-mapping>
+          
+          
+         <servlet>
+               <servlet-name>FeedbackUpdate </servlet-name>
+               <servlet-class>Hotel.FeedbackUpdate</servlet-class>
+          </servlet>
+          <servlet-mapping>
+                  <servlet-name>FeedbackUpdate</servlet-name>
+                   <url-pattern>/FeedbackUpdate</url-pattern>
+          </servlet-mapping>
+          
+         <servlet>
+               <servlet-name>FeedbackDelete </servlet-name>
+                 <servlet-class>Hotel.FeedbackDelete</servlet-class>
+         </servlet>
+         <servlet-mapping>
+                 <servlet-name>FeedbackDelete</servlet-name>
+                   <url-pattern>/FeedbackDelete</url-pattern>
+          </servlet-mapping>
+</web-app>
